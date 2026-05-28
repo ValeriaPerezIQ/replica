@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replica con Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!--Header-->
+    <header class="d-flex justify-content-between align-items-center bg-transparent px-4 py-3">
+        <!--logo-->
+        <h1 class="navbar-brand text-danger fw-bold fs-2">
+            NETFLIX
+        </h1>
+
+        <div class="d-flex gap-2 align-items-center">
+            <!--menu desplegable-->
+            <select class="form-select bg-dark text-white w-auto">
+                <option class="text-dark"> Español</option>
+                <option class="text-dark"> English</option>
+            </select>
+            <!--boton inicio de sesión-->
+            <button class="btn btn-danger">
+                Inicar sesión
+            </button>
+        </div>
+
+
+    </header>
+
+    <section class=" hero d-flex justify-content-center align-items-center text-center text-white">
+        <div class="d-flex flex-column align-items-center">
+            <h1 class="fw-bold display-5">
+                Unlimited movies, TV
+            </h1>
+            <h1 class="fw-bold display-5">
+                shows,
+                and more
+            </h1>
+            <p class="fs-4">
+                Starts at MXN 139. Cancel anytime.
+            </p>
+            <p class="fs-5">
+                Ready to watch? Enter your email to create or restart your membership.
+            </p>
+
+            <div class="d-flex gap-2 mt-3">
+
+                <input type="email" placeholder="Email adress" class=" form-control bg-dark text-white p-3">
+
+                <button class="btn btn-danger btn-lg">
+                    Get Started
+
+                </button>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class="plan  d-flex justify-content-center text-white p-5">
+        <img src="https://cdn-icons-png.flaticon.com/128/3418/3418899.png" class="img-fluid" style="width:80px;">
+
+        <div class="planPropaganda d-flex  align-items-center justify-content-between rounded-4 px-4 py-2  w-75"
+            style="background: linear-gradient(to right,#1b1139,#24124d,#2d1b69);">
+            <div class="textoPropaganda d-flex flex-column  align-items-center">
+                <h3 class="fw-bold mb-1">
+                    The Netflix you love for just MXN 139.
+                </h3>
+                <p class="fs-5">
+                    Get our most affordable, ad-supported plan.
+                </p>
+            </div>
+
+            <button class="btn btn-dark text-white px-4">
+                Learn More
+
+            </button>
+
+
+
+        </div>
+
+
+
+    </section>
+
+    <section class=" trending   justify-content-center py-5">
+        <h2 class="text-white fw-bold mb-4">
+            Trending Now
+        </h2>
+       <div class="row g-4 justify-content-center">
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVqt0HnBjYaNABUra6yhTWVP8h0OgAyDDmQ&s"
+                    class="img-fluid rounded-3 w-100"
+                    style="height:300px; object-fit:cover;">
+
+            </div>
+      
+
+       
+             <div class="col-12 col-md-6 col-lg-3">
+
+                <img src="https://m.media-amazon.com/images/M/MV5BNzM3OTRlZDktYTk0OS00OTlmLWFhMjctMTZiODU4N2RiYzhhXkEyXkFqcGc@._V1_QL75_UX190_CR0,0,190,281_.jpg"
+                    class="img-fluid rounded-3 w-100"
+                    style="height:300px; object-fit:cover;">
+>
+
+            </div>
+       
+
+        
+             <div class="col-12 col-md-6 col-lg-3">
+
+                <img src="https://www.screenhub.com.au/wp-content/uploads/sites/4/2026/03/WAR1.jpg?w=1200"
+                    class="img-fluid rounded-3"    w-100"
+                       style="height:300px; object-fit:cover;">
+
+            </div>
+       
+
+
+
+        </div>
+
+    </section>
+
+
+</body>
+
+</html>
